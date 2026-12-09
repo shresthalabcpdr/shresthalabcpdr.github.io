@@ -6,8 +6,8 @@ view: card
 
 # Optional banner image (relative to `assets/media/` folder).
 banner:
-  caption: 'Shrestha Lab Research Overview'
-  image: 'lab_research_overview.png'
+  caption: ''
+  image: ''
 ---
 
 The **Shrestha Lab** is a computational cancer genomics and data science research group at the **[Center for Prostate Disease Research (CPDR)](https://sites.google.com/usuhs.edu/cpdr)**. Our research interests fall under the broad categories of cancer genomics, computational biology, systems biology, and machine learning. 
